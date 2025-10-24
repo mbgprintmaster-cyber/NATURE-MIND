@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nature Inspiration</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; font-family:"Poppins", sans-serif; }
+  body { background: linear-gradient(to bottom, #f0f8ff, #e0f7fa); color:#333; line-height:1.7; scroll-behavior:smooth; overflow-x:hidden; }
+  header { display:flex; justify-content:space-between; align-items:center; padding:20px 50px; background:#fff; box-shadow:0 2px 6px rgba(0,0,0,0.1); position:sticky; top:0; z-index:100;}
+  header .logo { font-size:24px; color:#1e3a8a; font-weight:bold; }
+  nav ul { display:flex; list-style:none; }
+  nav ul li { margin-left:20px; }
+  nav ul li a { text-decoration:none; color:#333; transition:0.3s; }
+  nav ul li a:hover, nav ul li a.active { color:#2563eb; }
+
+  /* HERO */
+  .hero { position:relative; text-align:center; height:400px; overflow:hidden; }
+  .hero img { width:100%; height:100%; object-fit:cover; display:block; filter: brightness(0.7); }
+  .hero-text { position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); color:white; text-shadow:1px 1px 6px rgba(0,0,0,0.6); }
+  .hero-text p { font-size:18px; margin-bottom:10px; animation:fadeSlideUp 2s ease forwards; opacity:0; animation-delay:0.5s;}
+  .hero-text h1 { font-size:36px; margin-bottom:5px; animation:fadeSlideUp 2s ease forwards; opacity:0; animation-delay:0.8s;}
+  .hero-text span { font-style:italic; font-size:16px; animation:fadeSlideUp 2s ease forwards; opacity:0; animation-delay:1s;}
+
+  /* Gradient light overlay */
+  .gradient-light { position:absolute; top:0; left:0; width:100%; height:100%; pointer-events:none; background: radial-gradient(circle at 50% 20%, rgba(255,255,255,0.3), transparent 70%); animation:lightMove 6s ease-in-out infinite alternate; }
+
+  @keyframes lightMove {
+    0% { background-position:50% 20%; }
+    100% { background-position:70% 40%; }
+  }
+
+  /* Story Section */
+  section { max-width:900px; margin:50px auto; padding:0 20px; opacity:0; transform:translateY(40px); transition: all 1s ease; }
+  section.active { opacity:1; transform:translateY(0); }
+  h2 { color:#1e3a8a; margin-bottom:20px; text-align:center; }
+  #stories p { text-align:justify; text-indent:50px; margin-bottom:25px; font-size:17px; }
+
+  /* Moments / Posts */
+  .posts { display:flex; flex-direction:column; gap:30px; }
+  .post { background:#fff; border-radius:12px; box-shadow:0 3px 10px rgba(0,0,0,0.1); padding:20px; opacity:0; transform:translateY(40px); transition: all 1s ease; }
+  .post.active { opacity:1; transform:translateY(0); }
+  .post img { width:100%; border-radius:12px; object-fit:cover; margin-bottom:15px; max-height:300px; }
+  .post .category { display:inline-block; background:#1e3a8a; color:white; padding:5px 12px; border-radius:20px; font-size:12px; margin-bottom:10px; }
+  .post h2 { font-size:18px; margin-bottom:10px; }
+  .post p { font-size:14px; color:#555; }
+
+  /* Quotes */
+  #quotes blockquote { text-align:center; font-style:italic; color:#555; margin:20px 0; }
+
+  /* Contact */
+  #contact { text-align:center; background:#1e8a54; color:white; padding:40px 20px; border-radius:12px; margin-top:50px; }
+  #contact a { color:#a5b4fc; text-decoration:none; }
+  #contact a:hover { text-decoration:underline; }
+
+  /* Hero text animation */
+  @keyframes fadeSlideUp { from {opacity:0; transform:translateY(40px);} to {opacity:1; transform:translateY(0);} }
+
+  /* Falling leaves particles */
+  canvas { position:fixed; top:0; left:0; pointer-events:none; z-index:50; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">NatureMind</div>
+  <nav>
+    <ul>
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#stories">Stories</a></li>
+      <li><a href="#moments">Moments</a></li>
+      <li><a href="#quotes">Quotes</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero">
+  <img src="mountains.jpg" alt="Mountains">
+  <div class="gradient-light"></div>
+  <div class="hero-text">
+    <p>Peace & Serenity</p>
+    <h1>Find Calm in Every Mountain</h1>
+    <span>“The higher you climb, the clearer the view.”</span>
+  </div>
+</section>
+
+<!-- STORIES SECTION -->
+<section id="stories">
+  <h2>Stories</h2>
+  <p>
+    Nature is a quiet teacher. It speaks softly through the whisper of the wind and the rhythm of waves, yet its lessons echo deeply within us. When we walk beneath the trees or climb a mountain, something in us begins to remember — that we are part of something vast, gentle, and enduring. The mountains remind us of strength, the rivers teach us movement, and the skies whisper about freedom. Every sunrise feels like a promise — that no matter how dark the night becomes, light will always return. Nature doesn’t ask for perfection; it simply invites us to exist, to breathe, and to grow. In every leaf that falls and every flower that blooms, there’s a story of letting go and becoming. It tells us that even endings can be beautiful, and every season of life has its own purpose. We, too, are like the earth — constantly changing, sometimes breaking, yet always capable of healing.
+  </p>
+  <p>
+    Life, much like nature, moves in cycles. There are days of sunshine and laughter, but there are also days of storms and silence. Yet, it’s in the storms where our roots are tested and strengthened. The rain may fall hard, but it nourishes us in ways we don’t always understand. The wind may bend us, but it teaches us flexibility. And when the sky clears, we realize that the struggle wasn’t meant to destroy us — it was meant to make us bloom. Nature never hurries, yet everything happens in its perfect time. The trees don’t rush to grow their branches, and the flowers don’t compete to bloom first; they simply trust the process. Maybe that’s the secret of peace — to let life unfold as it should, to trust that even our waiting has meaning.
+  </p>
+  <p>
+    There is healing in silence, and peace in stillness. When we take time to sit beside a river or watch the clouds drift by, we begin to hear the quiet rhythm of our own hearts. We realize that healing doesn’t happen when we force it — it happens when we allow ourselves to rest, to breathe, and to forgive. Just like the forest recovers after fire, we, too, can rise from the ashes of pain. Nature doesn’t hold grudges; it simply renews itself.
+  </p>
+  <p>
+    The beauty of nature is a reflection of the beauty of life itself. Every mountain stands tall not because it has never been broken, but because it has endured. Every river flows not because it has never met obstacles, but because it found ways around them. Life, too, is like that. We are not meant to be perfect — we are meant to be growing, evolving, and discovering the meaning of our journey.
+  </p>
+</section>
+
+<!-- MOMENTS SECTION -->
+<section id="moments">
+  <h2>Moments</h2>
+  <div class="posts">
+    <div class="post">
+      <img src="fashion1.jpg" alt="">
+      <span class="category">MOTIVATION</span>
+      <h2>“Every sunrise brings new hope — keep moving forward.”</h2>
+      <p>2 days ago</p>
+    </div>
+    <div class="post">
+      <img src="fashion2.jpg" alt="">
+      <span class="category">GROWTH</span>
+      <h2>“Bloom where you are planted — even in the toughest soil.”</h2>
+      <p>3 days ago</p>
+    </div>
+    <div class="post">
+      <img src="fashion3.jpg" alt="">
+      <span class="category">REFLECTION</span>
+      <h2>“Sometimes you need to get lost to find your true path.”</h2>
+      <p>5 days ago</p>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTES SECTION -->
+<section id="quotes">
+  <h2>Quotes</h2>
+  <blockquote>“In every walk with nature, one receives far more than he seeks.” — John Muir</blockquote>
+  <blockquote>“The earth has music for those who listen.” — William Shakespeare</blockquote>
+  <blockquote>“Adopt the pace of nature: her secret is patience.” — Ralph Waldo Emerson</blockquote>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact">
+  <h2>Contact</h2>
+  <p>📞 09946581070</p>
+  <p>📧 <a href="mailto:jamesmeltongeneracionquirante@gmail.com">jamesmeltongeneracionquirante@gmail.com</a></p>
+  <p>© 2025 NatureMind — Built with love and inspiration 🌿</p>
+</section>
+
+<!-- FALLING LEAVES CANVAS -->
+<canvas id="leaves"></canvas>
+
+<script>
+  // Scroll animation
+  const sections = document.querySelectorAll('section');
+  const posts = document.querySelectorAll('.post');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){ entry.target.classList.add('active'); }
+    });
+  }, { threshold:0.2 });
+  sections.forEach(s => observer.observe(s));
+  posts.forEach(p => observer.observe(p));
+
+  // Falling leaves animation
+  const canvas = document.getElementById('leaves');
+  const ctx = canvas.getContext('2d');
+  let W = canvas.width = window.innerWidth;
+  let H = canvas.height = window.innerHeight;
+
+  const leaves = [];
+  const leafCount = 60;
+
+  function random(min,max){ return Math.random()*(max-min)+min; }
+
+  class Leaf {
+    constructor(){ this.reset(); }
+    reset(){
+      this.x = random(0,W);
+      this.y = random(-H,0);
+      this.size = random(10,25);
+      this.speed = random(0.5,2);
+      this.angle = random(0,2*Math.PI);
+    }
+    draw(){
+      ctx.fillStyle = 'rgba(255,255,255,0.7)';
+      ctx.beginPath();
+      ctx.arc(this.x, this.y, this.size/2, 0, Math.PI*2);
+      ctx.fill();
+    }
+    update(){
+      this.y += this.speed;
+      this.x += Math.sin(this.angle)*0.5;
+      this.angle += 0.01;
+      if(this.y>H) this.reset();
+      this.draw();
+    }
+  }
+
+  for(let i=0;i<leafCount;i++){ leaves.push(new Leaf()); }
+
+  function animate(){
+    ctx.clearRect(0,0,W,H);
+    leaves.forEach(l => l.update());
+    requestAnimationFrame(animate);
+  }
+  animate();
+  window.addEventListener('resize', ()=>{ W=canvas.width=window.innerWidth; H=canvas.height=window.innerHeight; });
+</script>
+
+</body>
+</html>
